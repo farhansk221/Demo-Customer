@@ -1,0 +1,26 @@
+.customers-header {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  height: 44px;
+  margin: 0;
+  padding: 0 20px;
+  position: sticky;
+  top: 48px; /* height of top logo header */
+  background: #fff;
+  z-index: 900;
+  border-bottom: 1px solid #eee;
+}
+
+.customers-badge {
+  margin-left: 8px;
+  background-color: #e0f2f1; 
+  color: #1b5e20;           
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 12px;       
+  display: inline-block;
+}

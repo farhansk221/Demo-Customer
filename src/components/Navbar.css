@@ -1,0 +1,29 @@
+.header {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 20px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo img {
+  height: 20px;  
+  width: auto;
+}
+
+.logo span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
